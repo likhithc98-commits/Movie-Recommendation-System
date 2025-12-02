@@ -209,10 +209,8 @@ This project is open source and available under the MIT License.
 
 ## 👤 Author
 
-**Your Name**  
-Gradient Student | Digital Health | La Trobe University  
-[LinkedIn](https://www.linkedin.com/in/your-profile/) | [GitHub](https://github.com/likhithc98-commits/)
-
+**C. Likhith**Gradient Student | Digital Health | La Trobe University  
+[LinkedIn](https://www.linkedin.com/in/c-likhith-670a1b235/)
 ---
 
 **Happy Movie Watching! 🍿🎬**
